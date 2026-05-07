@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acsmon-client"
+version = "1.0.0"
+description = "Official Python client for the ACS Monitor REST API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "Anglia Computer Solutions Ltd.", email = "info@angliacomputersolutions.co.uk" },
+]
+keywords = ["acs-monitor", "acsmon", "monitoring", "snmp", "api-client"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Monitoring",
+  "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = [
+  "requests>=2.28",
+]
+
+[project.urls]
+Homepage = "https://acsmon.com/"
+Repository = "https://github.com/jonth93/acsmon-python-client"
+Issues = "https://github.com/jonth93/acsmon-python-client/issues"
+Changelog = "https://github.com/jonth93/acsmon-python-client/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+include = ["acsmon_client*"]
+exclude = ["examples*", "tests*"]
